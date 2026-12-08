@@ -1,0 +1,60 @@
+Sale_ID,Sale_Date,Category,Description,Amount_SAR,Payment_Method,City
+S0001,2026-10-05,Groceries,Supermarket basket,108.29,Card,Dammam
+S0002,2026-10-08,Shopping,Notebook purchase,181.58,Apple Pay,Riyadh
+S0003,2026-10-11,Health,Vitamins,254.87,Cash,Jeddah
+S0004,2026-10-14,Dining,Lunch takeaway,42.00,Card,Dammam
+S0005,2026-10-17,Bills,Internet bill,115.29,Apple Pay,Riyadh
+S0006,2026-10-20,Groceries,Espresso,188.58,Cash,Jeddah
+S0007,2026-10-23,Transport,Parking,261.87,Card,Dammam
+S0008,2026-10-26,Groceries,Fresh vegetables,49.00,Apple Pay,Riyadh
+S0009,2026-10-29,Shopping,Office stationery,122.29,Apple Pay,Jeddah
+S0010,2026-11-01,Health,Medical supplies,195.58,Card,Jeddah
+S0011,2026-11-04,Dining,Cafe breakfast,268.87,Apple Pay,Riyadh
+S0012,2026-11-07,Coffee,Phone plan,56.00,Cash,Jeddah
+S0013,2026-11-10,Coffee,Coffee shop,129.29,Card,Dammam
+S0014,2026-11-13,Transport,Ride-hailing trip,149.50,Apple Pay,Riyadh
+S0015,2026-11-16,Groceries,Grocery delivery,275.87,Cash,Jeddah
+S0016,2026-11-19,Dining,Online order,63.00,Card,Dammam
+S0017,2026-11-22,Health,Pharmacy purchase,136.29,Apple Pay,Riyadh
+S0018,2026-11-25,Dining,Office meal,209.58,Cash,Jeddah
+S0019,2026-10-02,Bills,Electricity bill,1205.40,Card,Dammam
+S0020,2026-10-05,Coffee,Cappuccino,70.00,Apple Pay,Riyadh
+S0021,2026-10-08,Health,Taxi fare,143.29,Cash,Jeddah
+S0022,2026-10-11,Groceries,Milk and bread,216.58,Card,Dammam
+S0023,2026-10-14,Shopping,Home accessories,289.87,Apple Pay,Riyadh
+S0024,2026-10-17,Health,Clinic visit,77.00,Cash,Jeddah
+S0025,2026-10-20,Dining,Restaurant dinner,150.29,Card,Dammam
+S0026,2026-10-23,Bills,Monthly subscription,223.58,Apple Pay,Riyadh
+S0027,2026-10-25,Coffee,Iced latte,296.87,Cash,Jeddah
+S0028,2026-10-29,Transport,Fuel,84.00,Card,Dammam
+S0029,2026-11-01,Groceries,Supermarket basket,157.29,Apple Pay,Riyadh
+S0030,2026-11-04,Shopping,Notebook purchase,230.58,Card,Jeddah
+S0031,04-11-2026,Health,Vitamins,303.87,Card,Dammam
+S0032,2026-11-10,Dining,Lunch takeaway,91.00,Apple Pay,Riyadh
+S0033,2026-11-13,Bills,Internet bill,164.29,Cash,Jeddah
+S0034,2026-11-16,Coffee,Espresso,237.58,Card,Dammam
+S0035,2026-11-19,Transport,Parking,310.87,Apple Pay,Riyadh
+S0036,2026-11-22,,Pharmacy purchase,98.00,Cash,Jeddah
+S0037,2026-11-25,Shopping,Office stationery,171.29,Card,Dammam
+S0038,2026-10-02,Health,Medical supplies,244.58,Apple Pay,Riyadh
+S0039,2026-10-05,Dining,Cafe breakfast,317.87,Cash,Jeddah
+S0040,2026-10-08,Bills,Phone plan,88.75,Card,Dammam
+S0041,2026-10-11,Coffee,Online add-on purchase,79.25,Apple Pay,Riyadh
+S0041,2026-10-11,Coffee,Coffee shop,178.29,Apple Pay,Riyadh
+S0042,2026-10-14,Transport,Ride-hailing trip,251.58,Cash,Jeddah
+S0043,2026-13-05,Groceries,Grocery delivery,39.87,Card,Dammam
+S0044,2026-10-20,Shopping,Online order,112.00,Apple Pay,Riyadh
+S0045,2026-10-23,Health,Pharmacy purchase,185.29,Cash,Jeddah
+S0046,2026-10-26,Dining,Office meal,258.58,Card,Dammam
+S0047,2026-10-29,Bills,Electricity bill,,Apple Pay,Riyadh
+S0048,2026-11-01,Coffee,Cappuccino,119.00,,Jeddah
+S0049,2026-11-04,Transport,Taxi fare,192.29,Card,Dammam
+S0050,2026-11-07,Groceries,Milk and bread,265.58,Apple Pay,Riyadh
+S0051,2026-11-10,Shopping,Home accessories,53.87,Cash,Jeddah
+S0052,2026-11-13,,Monthly subscription,126.00,Card,Dammam
+S0053,2026-11-16,Dining,Restaurant dinner,199.29,Apple Pay,Riyadh
+S0054,2026-11-19,Bills,Refund - returned item,-42.50,Cash,Jeddah
+S0055,2026-11-22,Coffee,Iced latte,60.87,Card,Dammam
+S0056,2026-11-25,Transport,Fuel,133.00,Apple Pay,Riyadh
+S0057,2026-10-02,Groceries,Supermarket basket,206.29,Cash,Jeddah
+S0058,2026-10-05,Shopping,Notebook purchase,279.58,Card,Dammam
